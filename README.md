@@ -150,6 +150,7 @@ Repositories created since the release that contain Rattle or AnTT code. Most sa
 - [rattle-roaringbitmap](https://github.com/OnlyMyRailgun/rattle-roaringbitmap) - An unofficial Rattle library for 32-bit Roaring bitmaps with AnTT proofs for both container conversions and tests for the public set operations.
 - [rattle-sha256](https://github.com/martinshane/rattle-sha256) - A SHA-256 library whose one-shot and streaming functions are proved against a FIPS 180-4 specification in AnTT, with a theorem that any split of the input gives the same digest (the library's proofs hold for MIR). Its README reports 22 passing tests including NIST vectors, 32 mutations rejected by the build, and a consumer executable with an unconditional whole-program verdict. Unofficial.
 - [rattle-web](https://github.com/martinshane/rattle-web) - A website starter with a GET-only HTTP/1.1 request-head parser and HTML text escaping proved against AnTT specifications, and a server executable whose whole-program verdict passes (`#[never_panics]`, no axioms, no foreign code). Its README reports 50 parser fixtures passing over a real socket and 16 rejected mutations, and calls it a research preview. Unofficial.
+- [rattle-hyphenation](https://github.com/MaratLOTR/rattle-hyphenation) - An unofficial Rattle library for word hyphenation in six languages, with all 16 tests passing under `proved = False` (formal verification disabled).
 
 ### Related languages
 
