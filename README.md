@@ -117,6 +117,7 @@ These are the works named in the acknowledgments of [upstream's README](https://
 - [rattlings](https://github.com/fkodom/rattlings) - A Rustlings-style course. It has a setup guide and an outline of about 75 planned exercises; its README says no chapter is written yet.
 - [rattle.wiki](https://rattle.wiki) - An unofficial community documentation site, in Chinese.
 - [Rattle-Two-Languages](https://github.com/valorisa/Rattle-Two-Languages) - A guide in French, with runnable examples, to two unrelated languages that share the name Rattle: Anthropic's and another one.
+- [made with rattle](https://madewithrattle.com/) - Unofficial. A catalogue of 20 Rattle programs and proofs (upstream's examples and proof stack, and seven community projects), each with its contract quoted from source and how far its proof reaches as its README states. Nothing on the site was compiled or proved for it.
 
 ## Tools
 
