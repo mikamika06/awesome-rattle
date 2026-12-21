@@ -118,6 +118,7 @@ These are the works named in the acknowledgments of [upstream's README](https://
 - [rattle.wiki](https://rattle.wiki) - An unofficial community documentation site, in Chinese.
 - [Rattle-Two-Languages](https://github.com/valorisa/Rattle-Two-Languages) - A guide in French, with runnable examples, to two unrelated languages that share the name Rattle: Anthropic's and another one.
 - [made with rattle](https://madewithrattle.com/) - Unofficial. A catalogue of 20 Rattle programs and proofs (upstream's examples and proof stack, and seven community projects), each with its contract quoted from source and how far its proof reaches as its README states. Nothing on the site was compiled or proved for it.
+- [rattle-lang.org](https://rattle-lang.org/) - Unofficial. Independent community field guide covering Rattle's architecture, threat model, interactive contract/AnTT walkthroughs, a Rattle vs. Rust/Verus/Lean comparison, and an ecosystem index; code examples are quoted from upstream rather than compiled in-browser. [Source](https://github.com/rattle-community/rattle-lang.org).
 
 ## Tools
 
@@ -254,6 +255,7 @@ Stars on 20 December 2026, three days after the release.
 - [rattle-roaringbitmap](https://github.com/OnlyMyRailgun/rattle-roaringbitmap) - An unofficial Rattle library for 32-bit Roaring bitmaps with AnTT proofs for both container conversions and tests for the public set operations.
 - [rattle-json](https://github.com/chigwell/rattle-json) - Read, search, edit and write JSON: a tree for small documents, pull events for nested streams and batches for top-level arrays and JSON Lines, on the standard library alone.
 - [rattle-markdown](https://github.com/VarunChopra261/rattle-markdown) - Markdown to HTML, proved free of script injection for the Linux program; `docs/PROOFS.md` says what is proved and what the proofs assume.
+- [rattle-mark](https://github.com/benelog/rattle-mark) - A Markdown library (CommonMark with GitHub's extensions) with one function, `render`, whose contract a proved build accepts: the HTML is fixed strings, escaped text and tags with listed attributes, it never panics and it ends. That the HTML is what CommonMark says is tested, not proved, and 33 of its loops end by a step count whose bound is tested too.
 - [clasp](https://github.com/clasp-rt/clasp) - A command-line argument parser with a static macro DSL and a dynamic builder, both on the verified standard library, with no other dependencies.
 - [rattle-hyphenation](https://github.com/MaratLOTR/rattle-hyphenation) - Word hyphenation in six languages, after Pyphen. Its README says the 16 tests pass with proofs turned off (`proved = False`).
 - [RattleSQL](https://github.com/RattleSQL/RattleSQL) - SQLite rebuilt in Rattle. The first release is a read-only command line that walks SQLite's B-trees; writing and recovery are experimental.
@@ -318,6 +320,7 @@ Stars on 20 December 2026, three days after the release.
 ## Other lists
 
 - [Awesome Rattle Finance](https://henryzhangpku.github.io/awesome-rattle-finance/) - Quantitative finance projects that use Rattle, with browser labs.
+- [Rattle Apps](https://rattleapps.com) - Unofficial directory of Rattle projects that says for each one what its proofs cover and what they leave out, taken from its README and source files, without re-running the proofs.
 
 ## Licence
 
