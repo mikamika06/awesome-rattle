@@ -166,6 +166,7 @@ All unofficial. None of these is affiliated with Anthropic. The status is what e
 - [maraca](https://github.com/apenugon/maraca) - A Cargo-like package manager, zero-Bazel build/prove/test/bench driver, and source registry ([maraca.dev](https://maraca.dev/)) for Rattle libraries, programs, and standalone AnTT roots, with `Seed.toml` manifests and `Seed.lock` pinning. Static binaries are released for x86-64 Linux and Apple Silicon macOS (tested in CI with no external toolchain dependencies on clean environments) and work with a locally built compiler or optional prebuilt toolchains. Unofficial.
 - [rattlebell](https://github.com/rattlebell/rattlebell) - A package manager, `bell`, and a registry at [rattlebell.com](https://rattlebell.com), built with security first.
 - [rattle-pm](https://github.com/Zdgsd/rattle-pm) - A lockfile-first package manager prototype: `new`, `add`, `install` and `path`. Its first package is [rattle-json](https://github.com/Zdgsd/rattle-json).
+- [Rattlery](https://rattlery.dev) - Package hub: every upload is signed and entered in a public log, and every version is queued for a proof re-check with a pinned compiler, shown on its package page. The Apache-2.0 client `rtly` adds, verifies and publishes packages ([source](https://github.com/rattlery/rtly)).
 - [rules_rattle](https://github.com/TraceMachina/rules_rattle) - Bazel 9 rules that expose upstream's crate, proof, test and FFI rules and add rules for interface builds, MIR collection and executable output tests.
 
 ### Check, audit and test
