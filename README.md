@@ -313,7 +313,7 @@ Stars on 20 December 2026, three days after the release.
 - [svm-antt](https://github.com/aeyakovenko/svm-antt) - An experimental, unaudited AnTT model of parts of the Solana runtime, ported from the author's Lean development.
 - [percolator-antt](https://github.com/aeyakovenko/percolator-antt) - An experimental, unaudited AnTT port of a perpetuals protocol: executable models and proofs, built on svm-antt, with no Rattle-language code.
 - [rattle-tckn-iban](https://github.com/berkayvuran/rattle-tckn-iban) - Validators for Turkish ID numbers and IBANs with specs, contracts and lemmas. Its README says no proof has been checked by the Rattle compiler yet, and logs an attempt to bootstrap the compiler on free CI runners.
-- [btc-pq-antt](https://github.com/quantumkets385/btc-pq-antt) - Experimental, unofficial AnTT models of multi-key state synchronization for Bitcoin's BIP-363 SHRINCS signatures, contrasting an unkeyed store that admits a cross-key rollback counterexample with a key-bound store where cross-key overwrites fail `antt check`; pure AnTT with no Rattle-language code.
+- [btc-pq-antt](https://github.com/quantumkets385/btc-pq-antt) - A small, unofficial AnTT model of counter syncing for SHRINCS, the hash-based signatures proposed for Bitcoin as BIP-363: a store without key IDs admits a cross-key rollback, while a store that binds each counter to its key makes such a sync fail `antt check`. Pure AnTT with no Rattle-language code; its README calls it an educational experiment.
 
 ### Related languages
 
