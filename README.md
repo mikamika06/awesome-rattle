@@ -151,6 +151,7 @@ All unofficial. None of these is affiliated with Anthropic. The status is what e
 - [rattle-toolchain](https://github.com/martinshane/rattle-toolchain) - A Docker image of the compiler for upstream `3237c1496`, built from source with kaniko by a pinned recipe and published on ghcr.io, with upstream's prechecked proof pack. Its `rattle` binary has the SHA-256 that independent bootstraps reported in [anthropics/rattle#13](https://github.com/anthropics/rattle/issues/13); the rest of the image has not been rebuilt by anyone else. `linux/amd64` only. Unofficial.
 - [nix-rattle](https://github.com/sei40kr/nix-rattle) - A Nix flake that builds Rattle from source on nixpkgs 26.11, with upstream's bootstrap split into cached derivations, and installs upstream's agent skills.
 - [rattle-doctor](https://github.com/Zdgsd/rattle-doctor) - One bash script that checks whether a machine, WSL2 included, can build Rattle before a six-hour bootstrap, and prints the command that fixes each problem. It only inspects.
+- [rattle-foundation/rattle](https://github.com/rattle-foundation/rattle) - Unofficial, an independent volunteer continuation of Rattle that is not affiliated with Anthropic: a one-line installer and prebuilt compilers for x86-64 Linux, which proves, and for Windows, which builds and runs programs but proves nothing, with AnTT included; the Linux compiler was rebuilt from source with no Rattle compiler and came out byte for byte the same, and the release is early and not audited.
 
 ### Run Rattle somewhere else
 
