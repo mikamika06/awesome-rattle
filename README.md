@@ -303,6 +303,7 @@ Stars on 20 December 2026, three days after the release.
 - [qedb](https://github.com/relationalproof/qedb) - An alpha SQL database with a B+ tree, snapshot isolation and a write-ahead log, limited to one table with two 64-bit integer columns. Contracts cover selected parts such as page layout, sum bounds and recovery decisions; the engine as a whole and power-loss safety are not proved. Unofficial.
 - [RattleKV](https://github.com/relationalproof/RattleKV) - An experimental in-memory key-value server for part of Redis's RESP2 protocol, with strings, hashes, sets and lists. Storage operations are proved against the standard library's map model; networking and Redis compatibility are tested against Redis 7.2.4. No persistence or authentication. Unofficial.
 - [rattle-ledger](https://github.com/relationalproof/rattle-ledger) - A feasibility spike of a double-entry ledger kernel with 4 accounts and a journal of 8 entries, held in memory. Its README reports a passing whole-program verdict and proofs that balances always sum to zero and that a rejected entry changes nothing. Unofficial.
+- [discord.rt](https://github.com/discord-rt/discord.rt) - An unofficial library for Discord bots, with slash commands, messages, voice and a pretend Discord for testing bots without a token. Selected parts have proofs, such as the gateway's transitions, rate limit counting and permissions; the main library that bots use is built with `proved = False` and is tested, not proved, and its own TLS client has not been audited.
 
 ### Science, maths and machine learning
 
