@@ -338,6 +338,7 @@ Stars on 20 December 2026, three days after the release.
 - [formspec](https://github.com/shiqimei/formspec) - A requirements language written in Rattle that makes assumptions explicit, runs scenarios and proves implementations against generated AnTT contracts.
 - [ri-harness](https://github.com/dpraj007/ri-harness) - A rewrite of a coding-agent harness in Rattle. Early: its README says there is no binary yet and the compiler is being bootstrapped in CI.
 - [certus](https://github.com/relationalproof/certus) - A research prototype of a browser runtime for AI agents, over a CLI or MCP, that refuses a click whose snapshot is stale or whose node has been replaced; it relies on the caller to report page changes. AnTT checks the click-authorization and network-policy decisions; DNS, TLS, the optional QuickJS scripting and the effects of a click are outside the proofs. Unofficial.
+- [ChronoVM](https://github.com/apenugon/chronovm) - Linux KVM microVM cloud for parallel AI agent swarms whose `agentvmm-rt` hypervisor is built in Rattle (`rattle verdict -O3`) with AnTT-checked syscall bounds (`mmap`, `munmap`, `memcpy`, `madvise`, `ioctl`, `tgkill`, and `O_NOFOLLOW` on `open`); open-proof / closed-source VMM (public verdict, TCB disclosure, SDKs, MCP server, and 159-check fuzz suite in `proofs/`), with the control plane in standard Rust. Unofficial.
 
 ### Proofs checked with AnTT
 
